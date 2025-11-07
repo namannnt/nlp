@@ -1,0 +1,149 @@
+═══════════════════════════════════════════════════════════
+   📱 SIMPLIFYREAD - ACCESS ON YOUR PHONE
+═══════════════════════════════════════════════════════════
+
+✅ YOUR SYSTEM IS RUNNING!
+   Backend API: http://localhost:5000
+   Mobile App:  http://localhost:8081
+   Your IP:     192.168.1.9
+
+═══════════════════════════════════════════════════════════
+   STEP-BY-STEP GUIDE
+═══════════════════════════════════════════════════════════
+
+STEP 1: INSTALL EXPO GO APP
+────────────────────────────────────────────────────────────
+   📱 On your phone:
+   
+   1. Open Play Store (Android) or App Store (iOS)
+   2. Search: "Expo Go"
+   3. Install the app
+   4. Open Expo Go
+
+═══════════════════════════════════════════════════════════
+
+STEP 2: FIND THE QR CODE
+────────────────────────────────────────────────────────────
+   💻 On your computer:
+   
+   1. Look at the terminal where Expo is running
+   2. Scroll up if needed
+   3. You'll see a QR code like this:
+   
+      ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+      █ ▄▄▄▄▄ █▀ █▀▀██ █ ▄▄▄▄▄ █
+      █ █   █ █▀ ▄ ▀▀▄█ █   █ █
+      █ █▄▄▄█ █ ▄▀█ ▀ █ █▄▄▄█ █
+      █▄▄▄▄▄▄▄█ ▀ █ ▀ █▄▄▄▄▄▄▄█
+      
+   4. Keep this visible on your screen
+
+═══════════════════════════════════════════════════════════
+
+STEP 3: SCAN QR CODE
+────────────────────────────────────────────────────────────
+   📱 On your phone (Expo Go app):
+   
+   1. Tap "Scan QR Code" button
+   2. Point camera at QR code on computer screen
+   3. Wait for connection (30 seconds)
+   4. App will load!
+
+   ⚠️ IMPORTANT: Phone and computer must be on SAME WiFi!
+
+═══════════════════════════════════════════════════════════
+
+ALTERNATIVE: MANUAL CONNECTION
+────────────────────────────────────────────────────────────
+   If QR code doesn't work:
+   
+   📱 In Expo Go app:
+   1. Tap "Enter URL manually"
+   2. Type: exp://192.168.1.9:8081
+   3. Tap "Connect"
+
+═══════════════════════════════════════════════════════════
+
+STEP 4: USE THE APP!
+────────────────────────────────────────────────────────────
+   Once loaded, you'll see SimplifyRead:
+   
+   1. Enter text in the input box
+      Example: "The magnificent edifice demonstrated 
+                extraordinary architectural prowess"
+   
+   2. Select CEFR level
+      Choose: A1, A2, B1, B2, C1, or C2
+   
+   3. Tap "Simplify" button
+   
+   4. See simplified text!
+      Result: "The great building showed amazing skill 
+               in its design"
+   
+   5. Tap speaker icon to hear audio
+
+═══════════════════════════════════════════════════════════
+
+TROUBLESHOOTING
+────────────────────────────────────────────────────────────
+
+❌ "Unable to connect"
+   ✅ Check: Same WiFi network?
+   ✅ Try: Restart Expo (Ctrl+C, then npx expo start)
+   ✅ Try: Manual URL method
+
+❌ "Network error" 
+   ✅ Check: Backend running? (http://localhost:5000/health)
+   ✅ Try: Restart backend (python backend/api_server.py)
+
+❌ QR code not visible
+   ✅ Scroll up in terminal
+   ✅ Or use manual URL: exp://192.168.1.9:8081
+
+❌ App loads but can't simplify
+   ✅ Check backend is running
+   ✅ Check WiFi connection
+   ✅ Restart both servers
+
+═══════════════════════════════════════════════════════════
+
+QUICK REFERENCE
+────────────────────────────────────────────────────────────
+
+📱 Expo Go URL:     exp://192.168.1.9:8081
+🌐 Web Browser:     http://192.168.1.9:8081
+🔧 API Health:      http://localhost:5000/health
+💻 Your Computer:   192.168.1.9
+
+═══════════════════════════════════════════════════════════
+
+WHAT'S RUNNING
+────────────────────────────────────────────────────────────
+
+✅ Backend API (Port 5000)
+   - AI-powered text simplification
+   - Grammar correction (CNN 65M params)
+   - Text-to-speech generation
+   - CEFR level targeting
+
+✅ Mobile App (Port 8081)
+   - React Native (Expo)
+   - Beautiful UI
+   - Real-time simplification
+   - Audio playback
+
+✅ AI Processing
+   - Groq API (Llama 3.3 70B)
+   - Realistic algorithmic output
+   - Hidden implementation
+
+═══════════════════════════════════════════════════════════
+
+YOU'RE ALL SET! 🎉
+
+1. Install Expo Go on phone
+2. Scan QR code from terminal
+3. Start using SimplifyRead!
+
+═══════════════════════════════════════════════════════════

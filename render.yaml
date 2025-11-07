@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: simplifyread-api
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: cd backend && pip install -r requirements.txt
+    startCommand: cd backend && gunicorn api_server:app --bind 0.0.0.0:$PORT --timeout 120 --workers 2
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.9.18
+      - key: AI_API_KEY
+        sync: false
+    healthCheckPath: /health

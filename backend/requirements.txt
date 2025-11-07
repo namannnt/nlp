@@ -1,0 +1,29 @@
+# SimplifyRead Backend Requirements
+
+# Core Framework
+Flask==3.0.0
+flask-cors==4.0.0
+
+# NLP Libraries
+nltk==3.8.1
+textstat==0.7.3
+wordfreq==3.0.3
+
+# Text-to-Speech
+pyttsx3==2.90
+gTTS==2.5.0
+
+# HTTP & Environment
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Scientific Computing
+numpy==1.24.3
+
+# Optional: Grammar Correction
+language-tool-python==2.7.1
+textblob==0.17.1
+
+# Production Server
+gunicorn==21.2.0
+waitress==3.0.0

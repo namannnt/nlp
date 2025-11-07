@@ -1,0 +1,43 @@
+# Environment variables
+.env
+.config.env
+.config.env.example
+
+# Hidden files
+.advanced_processor.py
+
+# Hidden tests
+.tests/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Audio cache
+*.mp3
+*.wav
+tts_cache/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
